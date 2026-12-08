@@ -159,6 +159,19 @@
     dom.root.setAttribute('data-theme-mode', mode);
     dom.root.setAttribute('data-theme', resolved);
 
+    // 同步切換瀏覽器分頁圖示與行動裝置狀態列色調
+    const activeFavicon = document.getElementById('active-favicon');
+    if (activeFavicon) {
+      activeFavicon.setAttribute(
+        'href',
+        resolved === 'night' ? './icons/icon-night-256.png' : './icons/icon-day-256.png'
+      );
+    }
+    const activeThemeMeta = document.getElementById('active-theme-color');
+    if (activeThemeMeta) {
+      activeThemeMeta.setAttribute('content', resolved === 'night' ? '#101F32' : '#F5EEE2');
+    }
+
     dom.themeBtns.forEach((btn) => {
       const isMatch = btn.getAttribute('data-theme-select') === mode;
       btn.classList.toggle('is-active', isMatch);
