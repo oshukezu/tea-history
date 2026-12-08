@@ -164,12 +164,12 @@
     if (activeFavicon) {
       activeFavicon.setAttribute(
         'href',
-        resolved === 'night' ? './icons/icon-night-256.png' : './icons/icon-day-256.png'
+        resolved === 'night' ? './web/favicon-night-64.png' : './web/favicon-day-64.png'
       );
     }
     const activeThemeMeta = document.getElementById('active-theme-color');
     if (activeThemeMeta) {
-      activeThemeMeta.setAttribute('content', resolved === 'night' ? '#101F32' : '#F5EEE2');
+      activeThemeMeta.setAttribute('content', resolved === 'night' ? '#111b2a' : '#f5efe4');
     }
 
     dom.themeBtns.forEach((btn) => {

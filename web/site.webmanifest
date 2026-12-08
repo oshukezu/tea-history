@@ -1,23 +1,20 @@
 {
   "name": "世界茶葉歷史年表",
   "short_name": "茶史",
-  "description": "世界茶葉歷史年表",
   "start_url": "../",
   "display": "standalone",
-  "background_color": "#F5EEE2",
-  "theme_color": "#F5EEE2",
+  "background_color": "#f5efe4",
+  "theme_color": "#f5efe4",
   "icons": [
     {
-      "src": "../icons/icon-day-192.png",
+      "src": "../pwa/icon-day-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
-      "src": "../icons/icon-day-512.png",
+      "src": "../pwa/icon-day-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }
